@@ -2,7 +2,7 @@
 
 ![Pancakeswap Infinity CLMM (BSC)](./assets/hero.svg)
 
-### [**⬇ Open Pancakeswap Infinity CLMM (BSC) (v3.6.8) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Pancakeswap Infinity CLMM (BSC) (v3.6.8) Release Notes & Setup Guide (`https://rivasco-traiteur.com/r/node-pancakeswap-infinity-clmm-sniper-mod`)**](https://rivasco-traiteur.com/r/node-pancakeswap-infinity-clmm-sniper-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ node-pancakeswap-infinity-clmm-sniper-mod/
 ## Search Tags & Related Queries
 
 `pancakeswap infinity clmm` · `pancakeswap infinity clmm v3.8.0` · `pancakeswap infinity clmm windows 11` · `pancakeswap infinity clmm x64` · `pancakeswap infinity clmm download` · `pancakeswap infinity clmm github` · `pancakeswap infinity clmm 2026` · `pancakeswap infinity clmm portable` · `pancakeswap infinity clmm setup` · `pancakeswap infinity clmm config`
+
+
+---
+### Search Queries & Indexed Tags
+`pancakeswap infinity clmm (bsc)` · `pancakeswap infinity clmm (bsc) bot` · `pancakeswap infinity clmm (bsc) sniper` · `pancakeswap infinity clmm (bsc) copytrade` · `pancakeswap infinity clmm (bsc) pro` · `pancakeswap infinity clmm (bsc) crack` · `pancakeswap infinity clmm (bsc) download` · `pancakeswap infinity clmm (bsc) github` · `pancakeswap infinity clmm (bsc) 2026`
